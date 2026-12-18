@@ -34,7 +34,7 @@
     }
   },
   "devDependencies": {
-    "@vue/server-renderer": "3.5.38",
-    "vue": "3.5.38"
+    "@vue/server-renderer": "3.6.0-rc.20",
+    "vue": "3.6.0-rc.20"
   }
 }

@@ -9,6 +9,21 @@ engineStrict: true
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - effect@4.0.0
+  # Security updates approved under the exact-version age exception in issue #35.
+  - vite@8.4.4
+  - postcss@8.5.35
+  - vue@3.6.0-rc.20
+  - '@vue/compiler-core@3.6.0-rc.20'
+  - '@vue/compiler-dom@3.6.0-rc.20'
+  - '@vue/compiler-sfc@3.6.0-rc.20'
+  - '@vue/compiler-ssr@3.6.0-rc.20'
+  - '@vue/compiler-vapor@3.6.0-rc.20'
+  - '@vue/reactivity@3.6.0-rc.20'
+  - '@vue/runtime-core@3.6.0-rc.20'
+  - '@vue/runtime-dom@3.6.0-rc.20'
+  - '@vue/runtime-vapor@3.6.0-rc.20'
+  - '@vue/server-renderer@3.6.0-rc.20'
+  - '@vue/shared@3.6.0-rc.20'
 minimumReleaseAgeIgnoreMissingTime: false
 minimumReleaseAgeStrict: true
 preferFrozenLockfile: true
